@@ -1,0 +1,26 @@
+[project]
+name = "mini-support-agent-env"
+version = "0.1.0"
+description = "Mini customer-support agent environment for learning end-to-end agent evaluation."
+readme = "README.md"
+authors = [
+    { name = "Shivam Kumar", email = "shivam7@outlook.in" }
+]
+requires-python = ">=3.12"
+dependencies = []
+license = "MIT"
+
+[project.scripts]
+mini-support-agent-env = "mini_support_agent_env.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
